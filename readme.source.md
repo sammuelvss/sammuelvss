@@ -1,4 +1,4 @@
-```aura width=830 height=300
+```aura width=830 height=300 
 <div style={{ display: 'flex', position: 'relative', width: '100%', height: '100%', borderRadius: 20, overflow: 'hidden', border: '1px solid #24473b', background: '#081c16' }}>
   <img src="bg.jpg" width={830} height={300} style={{ position: 'absolute', top: 0, left: 0, width: 830, height: 300, objectFit: 'cover' }} />
   <div style={{ display: 'flex', position: 'absolute', top: 0, left: 0, width: 830, height: 300, background: 'linear-gradient(90deg, rgba(6,24,19,0.82) 0%, rgba(9,34,27,0.58) 38%, rgba(11,46,36,0.12) 62%, rgba(11,46,36,0) 80%)' }} />
